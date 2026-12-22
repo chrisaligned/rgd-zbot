@@ -19,9 +19,9 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.2",
-    "@devvit/web": "0.13.11",
+    "@devvit/web": "0.15.8",
     "@types/node": "22.20.1",
-    "devvit": "0.13.11",
+    "devvit": "0.15.8",
     "esbuild": "0.28.1",
     "typescript": "6.0.3"
   },
