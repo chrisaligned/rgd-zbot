@@ -8,4 +8,4 @@ zbot is a free Reddit app for r/geometrydash. It replies to posts that contain a
 - Use of the app is also subject to Reddit's own terms and policies.
 - These terms may change; the current version is always this file.
 
-Contact: message u/Sayajiaji on Reddit or open an issue at https://github.com/cl3847/rgd-zbot/issues.
+Contact: message u/Sayajiaji on Reddit or open an issue at https://github.com/chrisaligned/rgd-zbot/issues.

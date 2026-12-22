@@ -9,7 +9,11 @@ import type {
 } from '@devvit/web/shared'
 import {Endpoint, EndpointMethod, type ErrorRsp} from '../shared/api.ts'
 import {lookupLevel} from './boomlings.ts'
-import {FOOTER_MARKER, formatReply} from './format-reply.ts'
+import {
+  FOOTER_MARKER,
+  formatReply,
+  LEGACY_FOOTER_MARKER,
+} from './format-reply.ts'
 import {
   type ClaimLease,
   type LifecycleEvent,
@@ -339,7 +343,8 @@ async function reconcileReply(
           comment.parentId === postId &&
           comment.authorName === appUsername &&
           comment.body.includes(levelId) &&
-          comment.body.includes(FOOTER_MARKER),
+          (comment.body.includes(FOOTER_MARKER) ||
+            comment.body.includes(LEGACY_FOOTER_MARKER)),
       )
     )
       return 'found'

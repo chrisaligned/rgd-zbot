@@ -6,7 +6,7 @@ import {after, before, beforeEach, test} from 'node:test'
 import {fileURLToPath} from 'node:url'
 import {type Context, reddit, redis, runWithContext} from '@devvit/web/server'
 import {Endpoint, type ErrorRsp} from '../shared/api.ts'
-import {FOOTER_MARKER} from './format-reply.ts'
+import {FOOTER_MARKER, LEGACY_FOOTER_MARKER} from './format-reply.ts'
 import {onReq} from './server.ts'
 
 type CommentCandidate = {
@@ -421,6 +421,18 @@ test('exhaustive reconciliation finds an expected reply older than the first 100
   assert.deepEqual(getCommentsOptions, [
     {postId: 't3_route', pageSize: 100, sort: 'new'},
   ])
+})
+
+test('reconciliation finds a reply carrying the pre-rename source link', async () => {
+  failFirstSubmit = true
+  comments = [
+    {...expectedReply(), body: `Level 12345678 ${LEGACY_FOOTER_MARKER}`},
+  ]
+
+  const rsp = await postTrigger(validPayload())
+
+  assert.equal(rsp.status, 200)
+  assert.equal(submitAttempts, 1)
 })
 
 test('a saturated listing with unread data is inconclusive and never authorizes retry', async () => {
