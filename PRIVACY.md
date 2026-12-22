@@ -26,4 +26,4 @@ The app logs which step each post reached (for example, level found or reply pos
 
 ## Contact
 
-Questions or removal requests: message u/Sayajiaji on Reddit or open an issue at https://github.com/cl3847/rgd-zbot/issues.
+Questions or removal requests: message u/Sayajiaji on Reddit or open an issue at https://github.com/chrisaligned/rgd-zbot/issues.

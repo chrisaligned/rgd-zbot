@@ -4,7 +4,7 @@ import type {LevelInfo} from './boomlings.ts'
 import {FOOTER, formatReply} from './format-reply.ts'
 
 const EXPECTED_FOOTER =
-  '^(Automated) ^| ^by ^[sayajiaji](https://www.reddit.com/user/Sayajiaji) ^| ^[instructions](https://www.reddit.com/r/geometrydash/wiki/bot) ^| ^[source](https://github.com/cl3847/rgd-zbot/)'
+  '^(Automated) ^| ^by ^[sayajiaji](https://www.reddit.com/user/Sayajiaji) ^| ^[instructions](https://www.reddit.com/r/geometrydash/wiki/bot) ^| ^[source](https://github.com/chrisaligned/rgd-zbot/)'
 
 const LEVEL: LevelInfo = {
   id: '12345678',

@@ -1,8 +1,10 @@
 import type {LevelInfo} from './boomlings.ts'
 
 export const FOOTER =
-  '^(Automated) ^| ^by ^[sayajiaji](https://www.reddit.com/user/Sayajiaji) ^| ^[instructions](https://www.reddit.com/r/geometrydash/wiki/bot) ^| ^[source](https://github.com/cl3847/rgd-zbot/)'
-export const FOOTER_MARKER = 'github.com/cl3847/rgd-zbot'
+  '^(Automated) ^| ^by ^[sayajiaji](https://www.reddit.com/user/Sayajiaji) ^| ^[instructions](https://www.reddit.com/r/geometrydash/wiki/bot) ^| ^[source](https://github.com/chrisaligned/rgd-zbot/)'
+export const FOOTER_MARKER = 'github.com/chrisaligned/rgd-zbot'
+// Replies posted before the GitHub account rename still carry the old link.
+export const LEGACY_FOOTER_MARKER = 'github.com/cl3847/rgd-zbot'
 
 // Song IDs at or above this come from RobTop's music library, not Newgrounds.
 const NEWGROUNDS_SONG_ID_LIMIT = 10_000_000

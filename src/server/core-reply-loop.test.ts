@@ -16,7 +16,7 @@ import {
 const LEVEL_ID = '10565740'
 const POST_ID = 't3_bloodbath' as const
 const FOOTER_FROM_RUST =
-  '^(Automated) ^| ^by ^[sayajiaji](https://www.reddit.com/user/Sayajiaji) ^| ^[instructions](https://www.reddit.com/r/geometrydash/wiki/bot) ^| ^[source](https://github.com/cl3847/rgd-zbot/)'
+  '^(Automated) ^| ^by ^[sayajiaji](https://www.reddit.com/user/Sayajiaji) ^| ^[instructions](https://www.reddit.com/r/geometrydash/wiki/bot) ^| ^[source](https://github.com/chrisaligned/rgd-zbot/)'
 
 const COMPLETE_BOOMLINGS_RESPONSE = [
   [
